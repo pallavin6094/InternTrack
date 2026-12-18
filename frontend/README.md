@@ -1,8 +1,206 @@
-# React + Vite
+# InternTrack – Internship Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. Project Overview
 
-Currently, two official plugins are available:
+InternTrack is a MERN stack web application developed to help students and job seekers manage their internship applications in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Users can add internship details, track application status, update information, search applications, and monitor upcoming deadlines through a simple dashboard.
+
+## 2. Features
+
+- **Dashboard:** Displays total applications, active pipeline, interviews, offers, response rate and offer rate.
+- **Add Applications:** Add company name, job role, location, stipend, application date, deadline and other details.
+- **Manage Applications:** View, edit and delete internship applications.
+- **Status Updates:** Update application status directly from the application list.
+- **Search and Filters:** Search by company, role, location or notes. Filter by status, work mode and priority.
+- **Sorting:** Sort applications by date, company name, deadline and recently updated.
+- **Deadline Tracking:** View upcoming application deadlines.
+- **Responsive Design:** Supports desktop and mobile screens.
+- **Validation and Error Handling:** Includes frontend validation, backend validation and API error handling.
+
+## 3. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Frontend development server and build tool |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
+| MongoDB | Database |
+| Mongoose | Database modelling and validation |
+| CSS | Styling and responsive design |
+| JavaScript | Application logic |
+
+## 4. Project Architecture
+
+InternTrack follows a client-server architecture.
+
+1. The React frontend provides the user interface.
+2. The frontend communicates with the backend through REST APIs.
+3. The Express server handles application requests and business logic.
+4. Mongoose manages database operations.
+5. MongoDB stores internship application records.
+
+**Architecture Flow:**
+
+React Frontend → Express REST API → Mongoose → MongoDB
+
+## 5. Project Structure
+
+```text
+InternTrack/
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── .env.example
+│   ├── package.json
+│   └── server.js
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── constants/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── index.css
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+└── README.md
+```
+
+## 6. Installation and Setup
+
+### Prerequisites
+
+- Node.js and npm
+- MongoDB local installation or MongoDB Atlas account
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/pallavin6094/InternTrack.git
+cd InternTrack
+```
+
+### Step 2: Setup Backend
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+CLIENT_URL=http://localhost:5173
+```
+
+Replace the MongoDB connection string with your own local or Atlas connection string.
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### Step 3: Setup Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed in the terminal, normally:
+
+```text
+http://localhost:5173
+```
+
+## 7. API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/health | Check backend health |
+| GET | /api/applications | Get all applications |
+| GET | /api/applications/stats | Get dashboard statistics |
+| GET | /api/applications/:id | Get an application |
+| POST | /api/applications | Create an application |
+| PUT | /api/applications/:id | Update an application |
+| PATCH | /api/applications/:id/status | Update application status |
+| DELETE | /api/applications/:id | Delete an application |
+
+## 8. Testing and Verification
+
+The following checks were performed during development:
+
+- Frontend ESLint check completed successfully.
+- Frontend production build completed successfully.
+- Backend health endpoint tested.
+- Invalid API routes and invalid application IDs tested.
+- Application creation, editing and deletion tested.
+- Application data persistence verified in MongoDB.
+- Search, filters and status updates tested.
+
+## 9. Screenshots
+### Dashboard
+<img width="959" height="413" alt="InternTrack Dashboard" src="https://github.com/user-attachments/assets/f0920ef7-c928-4f19-83bd-29d9ce6d3621" />
+
+### Application List
+<img width="935" height="358" alt="image" src="https://github.com/user-attachments/assets/1b5684d2-b203-4870-a665-3c3f08ba780b" />
+
+
+### Add Application Form
+<img width="897" height="400" alt="image" src="https://github.com/user-attachments/assets/9ad43f05-e84c-4f27-afab-dfd36b06d2ea" />
+
+## 10. Code0 Experience
+
+The Code0 VS Code extension by Frigga was used during development for code-related assistance and review.
+
+**Development activities:**
+1. Backend API Review
+Task: Reviewed the application controller.
+Code0 Assistance: Used Code0 to understand CRUD operations and identify possible issues.
+Independent Verification: Checked the controller code and tested the API endpoints.
+Outcome: Improved understanding of backend API operations.
+
+2. Database Schema Validation
+Task: Reviewed the Mongoose application schema.
+Code0 Assistance: Used Code0 to check required fields, data types and validation rules.
+Independent Verification: Checked the schema and tested application form submissions.
+Outcome: Better understanding of database validation.
+
+3. Frontend Form Review
+Task: Reviewed the React application form.
+Code0 Assistance: Used Code0 to examine form validation and submission handling.
+Independent Verification: Tested adding and editing internship applications.
+Outcome: Verified the form behaviour and validation.
+
+4. Error Handling Review
+Task: Reviewed backend error-handling middleware.
+Code0 Assistance: Used Code0 to examine API error responses and possible improvements.
+Independent Verification: Tested invalid API requests and checked their responses.
+Outcome: Better understanding of backend error handling.
+
+## 11. Known Limitations
+
+- The application currently focuses on individual internship application tracking.
+- User authentication and multi-user access are not included.
+- Email notifications and automatic job application submission are not included.
+
+## 12. Conclusion
+
+InternTrack provides a simple way to organize and monitor internship applications. It brings application details, status updates, search, filtering and deadline tracking together in one application. This project helped demonstrate practical development using the MERN stack.
