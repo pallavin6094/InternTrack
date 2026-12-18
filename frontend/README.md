@@ -168,32 +168,18 @@ The following checks were performed during development:
 
 ## 10. Code0 Experience
 
-The Code0 VS Code extension by Frigga was used during development for code-related assistance and review.
+The Code0 VS Code extension by Frigga was installed and configured as part of the development assessment.
 
-**Development activities:**
-1. Backend API Review
-Task: Reviewed the application controller.
-Code0 Assistance: Used Code0 to understand CRUD operations and identify possible issues.
-Independent Verification: Checked the controller code and tested the API endpoints.
-Outcome: Improved understanding of backend API operations.
+I attempted to connect the OpenRouter AI provider to use Code0 for code assistance and review. However, the connection was not completed due to the provider setup and credit requirements.
 
-2. Database Schema Validation
-Task: Reviewed the Mongoose application schema.
-Code0 Assistance: Used Code0 to check required fields, data types and validation rules.
-Independent Verification: Checked the schema and tested application form submissions.
-Outcome: Better understanding of database validation.
+The following activities were planned but could not be completed using Code0:
 
-3. Frontend Form Review
-Task: Reviewed the React application form.
-Code0 Assistance: Used Code0 to examine form validation and submission handling.
-Independent Verification: Tested adding and editing internship applications.
-Outcome: Verified the form behaviour and validation.
+1. Backend API and CRUD operation review.
+2. MongoDB schema and validation review.
+3. React form validation and submission review.
+4. Backend error handling review.
 
-4. Error Handling Review
-Task: Reviewed backend error-handling middleware.
-Code0 Assistance: Used Code0 to examine API error responses and possible improvements.
-Independent Verification: Tested invalid API requests and checked their responses.
-Outcome: Better understanding of backend error handling.
+The application was independently tested, including CRUD operations, database persistence, frontend validation and API error responses.
 
 ## 11. Known Limitations
 
