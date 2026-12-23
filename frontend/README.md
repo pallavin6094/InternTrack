@@ -47,7 +47,6 @@ React Frontend → Express REST API → Mongoose → MongoDB
 
 ## 5. Project Structure
 
-```text
 InternTrack/
 │
 ├── backend/
@@ -167,26 +166,31 @@ The following checks were performed during development:
 <img width="897" height="400" alt="image" src="https://github.com/user-attachments/assets/9ad43f05-e84c-4f27-afab-dfd36b06d2ea" />
 
 ## 10. Code0 Experience
+The Code0 VS Code extension by Frigga was installed and configured as part of this development assessment.
 
-The Code0 VS Code extension by Frigga was installed and configured as part of the development assessment.
+The extension was used to investigate the InternTrack repository and evaluate its code-understanding and analysis capabilities. A total of 25 test cases were conducted, covering the following areas:
 
-I attempted to connect the OpenRouter AI provider to use Code0 for code assistance and review. However, the connection was not completed due to the provider setup and credit requirements.
+1.Technology stack and repository structure identification.
+2.Backend API routes, controllers and CRUD operations.
+3.MongoDB schema, validation, indexes and database management.
+4.React components, frontend validation and API integration.
+5.Error handling, authentication and security practices.
+6.Responsive design and accessibility implementation.
+7.Automated testing, build tools, linting and code quality.
+8.Logging, monitoring and overall application architecture.
 
-The following activities were planned but could not be completed using Code0:
+Code0 successfully explained several aspects of the repository. However, source-code verification also identified factual inaccuracies in some responses, including incorrect descriptions of pagination, validation logic, responsive styles, accessibility features and database seed operations.
 
-1. Backend API and CRUD operation review.
-2. MongoDB schema and validation review.
-3. React form validation and submission review.
-4. Backend error handling review.
+During testing, OpenRouter free-model usage limits also interrupted some interactions. This was recorded as an external provider limitation.
 
-The application was independently tested, including CRUD operations, database persistence, frontend validation and API error responses.
+The test cases, actual results, observations and supporting screenshots are documented in the accompanying QA assessment report.
 
 ## 11. Known Limitations
-
-- The application currently focuses on individual internship application tracking.
-- User authentication and multi-user access are not included.
-- Email notifications and automatic job application submission are not included.
+-The application is primarily designed for individual internship application tracking.
+-User authentication and multi-user access are not currently implemented.
+-Email notifications and automatic job application submission are not supported.
+-Application data is managed through the configured MongoDB database.
 
 ## 12. Conclusion
-
-InternTrack provides a simple way to organize and monitor internship applications. It brings application details, status updates, search, filtering and deadline tracking together in one application. This project helped demonstrate practical development using the MERN stack.
+InternTrack provides a simple and organized way to manage and monitor internship applications. It brings application details, status updates, search, filtering and deadline tracking together in one application.
+This project demonstrates practical application development using the MERN stack, including React, Node.js, Express.js and MongoDB.
