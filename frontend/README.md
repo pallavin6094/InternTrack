@@ -46,7 +46,7 @@ InternTrack follows a client-server architecture.
 React Frontend → Express REST API → Mongoose → MongoDB
 
 ## 5. Project Structure
-
+```text
 InternTrack/
 │
 ├── backend/
